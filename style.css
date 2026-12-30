@@ -89,3 +89,31 @@ footer {
     padding: 10px 15px;
     border-radius: 5px;
 }
+
+.contact {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.contact h2 {
+    color: #173b68;
+    margin-bottom: 15px;
+}
+
+.contact a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #173b68;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.contact a:hover {
+    background: #285c96;
+}
